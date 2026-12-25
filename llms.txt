@@ -48,7 +48,7 @@ He is now a PhD candidate at the EPFL College of Management of Technology (Chair
 
 - Bayon (2026): a 3D walk through the Bayon temple at Angkor Thom, today and around 1200 — https://lucjodet.github.io/bayon/
 - Remork (2026): a tuk-tuk racing game in the temples of Angkor — https://lucjodet.github.io/Remork/
-- Convergence (2026): thirty-two carved spindles to arrange and view from any angle — https://lucjodet.github.io/Convergence-art/
+- Convergence (2026): a digitization of an art piece created by Daniel Jodet, thirty-two carved spindles to arrange and view from any angle — https://lucjodet.github.io/Convergence-art/
 
 ## Selected press
 
