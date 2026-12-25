@@ -2,11 +2,11 @@
 
 Personal website of Luc Jodet — entrepreneur, investor, and PhD candidate at EPFL researching AI and job displacement.
 
-A single self-contained HTML file (`index.html`): no build step, no dependencies.
+Two self-contained HTML files, with no build step and no dependencies: the homepage (`index.html`) and the coding projects (`projects/index.html`). Each carries its own copy of the shared styles, nav and footer, so change both together.
 
 ## Local preview
 
-Open `index.html` in a browser.
+Serve the folder with `python3 -m http.server 8000` and open <http://localhost:8000>. Links between the two pages need a server.
 
 ## Deploy on GitHub Pages
 
@@ -35,4 +35,4 @@ With the apex as the custom domain, GitHub issues one certificate for both hosts
 
 ### If the canonical host ever changes
 
-Search-and-replace `lucjodet.com` in `index.html` (canonical, `og:url`, JSON-LD `@id`s), `llms.txt`, `sitemap.xml`, `robots.txt`, `SITE_URL` in the workflow, and repoint the Gandi redirect for `lucopedia.com`.
+Search-and-replace `lucjodet.com` in `index.html` and `projects/index.html` (canonical, `og:url`, JSON-LD `@id`s), `llms.txt`, `sitemap.xml`, `robots.txt`, `SITE_URL` in the workflow, and repoint the Gandi redirect for `lucopedia.com`.

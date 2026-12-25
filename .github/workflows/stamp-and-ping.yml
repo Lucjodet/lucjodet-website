@@ -12,6 +12,7 @@ on:
     branches: [main]
     paths:
       - index.html
+      - projects/**
       - llms.txt
       - sitemap.xml
       - assets/**

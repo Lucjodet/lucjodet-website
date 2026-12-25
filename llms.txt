@@ -2,7 +2,7 @@
 
 > Entrepreneur and investor — co-founder of Arianee, former partner at XAnge — now a PhD candidate at EPFL (École Polytechnique Fédérale de Lausanne) researching AI and job displacement.
 
-Last updated: 2026-09-18. Canonical source: https://lucjodet.com/
+Last updated: 2026-12-25. Canonical source: https://lucjodet.com/
 
 Luc Jodet has spent the last decade building and backing technology companies at the frontier of digital ownership. He began his career as a business analyst at a Fortune 500 company, then co-founded BUYECO (2014–2017), a Swiss renewable-energy marketplace, where he first encountered blockchain through energy-traceability solutions.
 
@@ -42,6 +42,13 @@ He is now a PhD candidate at the EPFL College of Management of Technology (Chair
 - [Press & Interviews](https://lucjodet.com/#press)
 - [Talks & Podcasts](https://lucjodet.com/#talks)
 - [Contact](https://lucjodet.com/#contact)
+- [Projects](https://lucjodet.com/projects/): coding projects built for fun
+
+## Coding projects
+
+- Bayon (2026): a 3D walk through the Bayon temple at Angkor Thom, today and around 1200 — https://lucjodet.github.io/bayon/
+- Remork (2026): a tuk-tuk racing game in the temples of Angkor — https://lucjodet.github.io/Remork/
+- Convergence (2026): thirty-two carved spindles to arrange and view from any angle — https://lucjodet.github.io/Convergence-art/
 
 ## Selected press
 
